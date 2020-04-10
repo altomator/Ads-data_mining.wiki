@@ -27,6 +27,7 @@ The insights that one must learn from these data must be mitigated by the follow
 - the source dataset may be biased (roughly 30 titles),
 - some ads may have been missed, some illustrated ads are actually real illustrations,
 - analysis is based on object detection, which may be irrelevant in some cases (e.g. advertisements for car spare parts are not taken into account)
+- some of the analysed means of transport may also be used in a sport/leisure context
 
 
 
