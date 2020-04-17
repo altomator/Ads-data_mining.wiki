@@ -1,6 +1,6 @@
 This [graph](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Dailies_FR_1910-1920_issues-pages-ads.htm) presents the main characteristics of the dataset:
 - 65k illustrated ads data mined in French periodicals (mainly dailies), 
-- the periodicals dataset from which these ads have been data mined gathers $36k issues, 265k pages, from 16 daily titles and 15 magazine titles.
+- the periodicals dataset from which these ads have been data mined gathers 36k issues, 265k pages, from 16 daily titles and 15 magazine titles.
 
 ![Ads dataset statistics](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/ads-dataset.jpg)
 
