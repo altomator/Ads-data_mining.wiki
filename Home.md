@@ -3,7 +3,7 @@ This [graph](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mini
 - the periodicals dataset from which these ads have been data mined gathers 36k issues, 265k pages, from 16 daily titles and 15 magazine titles.
 
 ![Ads dataset statistics](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/ads-dataset.jpg)
-[Ads dataset](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_issues-pages-ads.htm)
+[Illustrated ads dataset](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_issues-pages-ads.htm)
 
 ## Object detection
 Yolo v3 have been applied to the ads images (see "Face and object detection" section on the Image Retrieval [page](https://github.com/altomator/Image_Retrieval). Seven "transports" classes are used: bicycle, car, motorbike, aiplane, train, truck, boat. Yolo v3 generated 17.5k annotations (1,400 on the means of transport classes).
@@ -20,7 +20,9 @@ Transfert training of a dedicated CNN model, leveraging this ground truth, might
 ## Analysis
 The following charts mainly show the impact of the WW1 on the economy, through the quantity of ads published, and the evolution of transport techniques. 
 
-![Means of transport vs other ads, per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-an.png)
+![Means of transport vs other ads, per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-year.jpg)
+[Analysis per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_ads-year.htm)
+
 ![Illustrated ads, total per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-mois.png)
 ![Illustrated ads, % per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/moy-mois.png)
 
