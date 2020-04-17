@@ -21,10 +21,12 @@ Transfert training of a dedicated CNN model, leveraging this ground truth, might
 The following charts mainly show the impact of the WW1 on the economy, through the quantity of ads published, and the evolution of transport techniques. 
 
 ![Means of transport vs other ads, per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-year.jpg)
-[Analysis per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_ads-year.htm)
+[Means of transport vs other ads, per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_ads-year.htm)
 
-![Illustrated ads, total per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-mois.png)
-![Illustrated ads, % per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/moy-mois.png)
+![Means of transport illustrated ads, per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-month.jpg)
+Means of transport illustrated ads, per [month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_mean-ads-month.htm) and [year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_total-ads-year.htm)
+
+![Illustrated ads, % per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/mean-month.png)
 
 The insights that one must learn from these data must be mitigated by the following facts:
 - the source dataset may be biased (roughly 30 titles),
