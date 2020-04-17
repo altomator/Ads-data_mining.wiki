@@ -1,18 +1,18 @@
 This [graph](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Dailies_FR_1910-1920_issues-pages-ads.htm) presents the main characteristics of the dataset:
-- 65k illustrated ads in 40k issues of French periodicals (mainly dailies), on 214k pages,
-- the periodicals dataset from which these ads have been data mined gathers $$ pages, from 16 daily titles and 15 magazine titles.
+- 65k illustrated ads data mined in French periodicals (mainly dailies), 
+- the periodicals dataset from which these ads have been data mined gathers $36k issues, 265k pages, from 16 daily titles and 15 magazine titles.
 
-![Ads dataset statistics](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/ads-dataset.png)
+![Ads dataset statistics](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/ads-dataset.jpg)
 
 ## Object detection
-Yolo v3 have been applied to the ads images (see "Face and object detection" section on the Image Retrieval [page](https://github.com/altomator/Image_Retrieval). Seven "transports" classes are used: bicycle, car, motorbike, aeroplane, train, truck, boat. Yolo v3 generated 17.5k annotations (1,400 on the means of transport classes).
+Yolo v3 have been applied to the ads images (see "Face and object detection" section on the Image Retrieval [page](https://github.com/altomator/Image_Retrieval). Seven "transports" classes are used: bicycle, car, motorbike, aiplane, train, truck, boat. Yolo v3 generated 17.5k annotations (1,400 on the means of transport classes).
 
-Yolo v3 may have some serious issues on inferencing objects on heritage newspapers ads. Mean recall is around 30% and mean 58%. As expected, the best performances are observed on the technical objects that have changed shape the least between 1910 and today, namely bicycles. the airplanes of that era are not recognized at all.
+Yolo v3 may have some serious issues on inferencing objects on heritage newspapers ads. Mean recall is around 30% and mean precision 58%. As expected, the best performances are observed on the technical objects that have changed shape the least between 1910 and today, namely bicycles. The airplanes of that era are not recognized at all.
 
 ## Human annotations
-Consequently, a human annotation campaign has been applied to the whole dataset, in order to fix false positives and false negatives. 3.5k annotations have been produced, using the editing features of the GallicaPix web app.
+Consequently, a human annotation campaign has been applied to the whole dataset, in order to fix false positives and false negatives. 6k annotations have been produced, using the editing features of the GallicaPix web app.
 
-![GallicaPix editor](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/gp-edition.png)
+![GallicaPix editor](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/gp-edition.jpg)
 
 Transfert training of a dedicated CNN model, leveraging this ground truth, might be a good option for a near future.
 
@@ -25,9 +25,9 @@ The following charts mainly show the impact of the WW1 on the economy, through t
 
 The insights that one must learn from these data must be mitigated by the following facts:
 - the source dataset may be biased (roughly 30 titles),
-- some ads may have been missed, some illustrated ads are actually real illustrations,
-- analysis is based on object detection, which may be irrelevant in some cases (e.g. advertisements for car spare parts are not taken into account)
-- some of the analysed means of transport may also be used in a sport/leisure context
+- some ads may have been missed, some illustrated ads are actually editorial content,
+- most of the analysis is based on object detection, which may be irrelevant in some cases (e.g. advertisements for car spare parts are not taken into account; transport ads may be purely textual)
+- some of the analysed means of transport may also be used to illustrate another context, not relevant to this analysis (e.g. sport/leisure/health)
 
 
 
