@@ -24,7 +24,7 @@ The following charts mainly show the impact of the WW1 on the economy, through t
 [Means of transport vs other ads, per year](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_ads-year.htm)
 
 ![Means of transport illustrated ads, per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-month.jpg)
-Means of transport illustrated ads, per month, [%](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_mean-ads-month.htm) and [total](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_total-ads-month.htm)
+Means of transport illustrated ads, per month: [% of published ads per page](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_mean-ads-month.htm) and [total of published ads](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_total-ads-month.htm)
 
 ![Illustrated ads, % per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/mean-month.png)
 
