@@ -26,9 +26,9 @@ The following charts mainly show the impact of the WW1 on the economy, through t
 ![Means of transport illustrated ads, per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/total-month.jpg)
 Means of transport illustrated ads, per month: [% of published ads per page](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_mean-ads-month.htm) and [total of published ads](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/Periodical_FR_1910-1920_total-ads-month.htm)
 
-![Illustrated ads, % per month](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/mean-month.png)
+For example, the analysis shows that military truck stocks were massively converted to civilian use from 1919 onwards.
 
-The insights that one must learn from these data must be mitigated by the following facts:
+The insights that one may learn from these data must be mitigated by the following facts:
 - the source dataset may be biased (roughly 30 titles),
 - some ads may have been missed, some illustrated ads are actually editorial content,
 - most of the analysis is based on object detection, which may be irrelevant in some cases (e.g. advertisements for car spare parts are not taken into account; transport ads may be purely textual)
