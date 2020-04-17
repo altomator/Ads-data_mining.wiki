@@ -11,7 +11,7 @@ Yolo v3 have been applied to the ads images (see "Face and object detection" sec
 Yolo v3 may have some serious issues on inferencing objects on heritage newspapers ads. Mean recall is around 30% and mean precision 58%. As expected, the best performances are observed on the technical objects that have changed shape the least between 1910 and today, namely bicycles. The airplanes of that era are not recognized at all.
 
 ## Human annotations
-Consequently, a human annotation campaign has been applied to the whole dataset, in order to fix false positives and false negatives. 6k annotations have been produced, using the editing features of the GallicaPix web app.
+Consequently, a human annotation campaign has been applied to the whole dataset, in order to fix false positives and false negatives. 6k annotations have been produced, using the editing features of the [GallicaPix](www.gallicapix.bnf.fr) web app.
 
 ![GallicaPix editor](http://www.euklides.fr/blog/altomator/Image_Retrieval/Ads-data-mining/gp-edition.jpg)
 
@@ -32,7 +32,7 @@ The insights that one may learn from these data must be mitigated by the followi
 - the source dataset may be biased (roughly 30 titles),
 - some ads may have been missed, some illustrated ads are actually editorial content,
 - most of the analysis is based on object detection, which may be irrelevant in some cases (e.g. advertisements for car spare parts are not taken into account; transport ads may be purely textual)
-- some of the analysed means of transport may also be used to illustrate another context, not relevant to this analysis (e.g. sport/leisure/health)
+- some of the means of transport may also be used to illustrate another context, not relevant to this analysis (e.g. sport/leisure/health)
 
 
 
